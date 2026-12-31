@@ -107,3 +107,17 @@ def test_pynput_calls():
     assert controller.position == (30, 40)
     backend.click("middle")
     assert clicked == ["M"]
+
+
+def test_dry_run_never_constructs_backend_or_clicker(capsys):
+    def forbidden(*args):
+        pytest.fail("dry run must never initialize the mouse or scheduler")
+
+    assert main(
+        ["-i", "500ms", "-d", "1100ms", "--position=-800,40", "--dry-run"],
+        forbidden,
+        forbidden,
+    ) == 0
+    assert capsys.readouterr().out == (
+        "Dry run: 3 left clicks at -800,40, every 0.5s, starting in 3s\n"
+    )
