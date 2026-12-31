@@ -3,9 +3,6 @@
 [![CI](https://github.com/Vasilis414/autoclicker-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/Vasilis414/autoclicker-cli/actions/workflows/ci.yml)
 ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-<!-- Enable after the first PyPI release:
-[![PyPI](https://img.shields.io/pypi/v/autoclicker-cli)](https://pypi.org/project/autoclicker-cli/)
--->
 
 A small, predictable autoclicker for the command line. It clicks at a steady
 interval, for a set number of clicks or a set time, and then stops.
@@ -14,11 +11,11 @@ Made for honest repetitive work: testing your own interfaces, clicking through
 tedious dialogs, and helping people for whom repeated clicking is painful or
 difficult.
 
+## Demo
+
 ```console
-$ autoclicker --interval 500ms --count 20
-20 left clicks at the pointer, every 0.5s, starting in 3s
-To stop: Ctrl+C, or push the pointer into the top-left corner.
-Done: 20 of 20 clicks.
+$ autoclicker --interval 500ms --count 20 --dry-run
+Dry run: 20 left clicks at the pointer, every 0.5s, starting in 3s
 ```
 
 ## Features

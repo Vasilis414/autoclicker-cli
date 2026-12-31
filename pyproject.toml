@@ -20,6 +20,11 @@ classifiers = [
     "Operating System :: POSIX :: Linux",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
     "Topic :: Utilities",
 ]
 dependencies = []
@@ -34,6 +39,7 @@ autoclicker = "autoclicker_cli.cli:main"
 [project.urls]
 Homepage = "https://github.com/Vasilis414/autoclicker-cli"
 Issues = "https://github.com/Vasilis414/autoclicker-cli/issues"
+Changelog = "https://github.com/Vasilis414/autoclicker-cli/releases"
 
 [tool.hatch.version]
 path = "src/autoclicker_cli/__init__.py"
